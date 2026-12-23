@@ -1,0 +1,30 @@
+{
+    "response": [
+        {
+            "maintainer": "Luan Weslley (luanweslley77)",
+            "oem": "Poco",
+            "device": "POCO X3 NFC",
+            "filename": "crDroidAndroid-17.0-20261217-surya-v13.2.zip",
+            "download": "https://sourceforge.net/projects/crdroid/files/surya/13.x/crDroidAndroid-17.0-20261217-surya-v13.2.zip/download",
+            "timestamp": 1797520381,
+            "md5": "d149286bf92e66a488c60cfee4e73dbc",
+            "sha256": "0c3ef31865e2e43aba508ec2afc2fc5d09e31ad18a0d6c23d0eb0202dee6e43d",
+            "size": 1928515642,
+            "version": "13.2",
+            "os_patch_level": "2026-12-01",
+            "os_sdk_level": 37,
+            "buildtype": "Monthly",
+            "forum": "https://xdaforums.com/t/rom-17-0-official-crdroid-v13-for-poco-x3-nfc-surya.4813497/",
+            "gapps": "https://sourceforge.net/projects/crdroid/files/gapps/",
+            "firmware": "",
+            "modem": "",
+            "bootloader": "",
+            "recovery": "https://sourceforge.net/projects/crdroid/files/surya/13.x/recovery/",
+            "paypal": "",
+            "telegram": "",
+            "dt": "https://github.com/crdroidandroid/android_device_xiaomi_surya",
+            "common-dt": "",
+            "kernel": "https://github.com/crdroidandroid/android_kernel_xiaomi_surya"
+        }
+    ]
+}
